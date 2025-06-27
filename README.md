@@ -104,3 +104,6 @@ Este proyecto es de código abierto y está disponible bajo la [Licencia MIT](LI
 ---
 
 ⭐ ¡Si te gusta este proyecto, dale una estrella en GitHub!
+
+---
+🚀 **Deployed successfully on GitHub Pages!**
